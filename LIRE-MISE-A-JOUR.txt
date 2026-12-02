@@ -1,0 +1,10 @@
+MISE À JOUR CUMULATIVE — NOS SOLUTIONS
+
+Ce ZIP remplace les précédents ZIP de modification des services.
+Il inclut les quatre nouveaux services, les deux photos des kits IP et quatre visuels originaux générés, sans légendes ni liens externes sous ces quatre images.
+
+Extraire au même niveau que index.html, remplacer les fichiers correspondants et fusionner assets. Conserver les autres fichiers du projet, notamment google….html, robots.txt, sitemap.xml et .git.
+
+Tester localement, puis envoyer sur GitHub pour Cloudflare.
+
+Cette version ajoute aussi la nouvelle image de la page Réalisations et son fichier realisations.css.
