@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://digital-batiment.pages.dev/sitemap.xml
+Sitemap: https://digitalbatimentafrique.com/sitemap.xml
