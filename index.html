@@ -189,6 +189,18 @@
               <div class="threshold-photo">
                 <img
                   src="assets/residence-tropicale.webp"
+                  srcset="
+                    assets/residence-tropicale-mobile.webp  830w,
+                    assets/residence-tropicale.webp        1280w
+                  "
+                  sizes="
+    (max-width: 480px) calc(100vw - 32px),
+    (max-width: 690px) calc(100vw - 40px),
+    (max-width: 800px) 650px,
+    (max-width: 1100px) calc((100vw - 94px) * 0.5122),
+    (max-width: 1336px) calc((100vw - 161px) * 0.5122),
+    602px
+  "
                   alt="Entrée d’une résidence tropicale avec portail et mur de clôture — photo d’illustration"
                   width="1280"
                   height="854"
@@ -279,8 +291,8 @@
                   <img
                     src="assets/camera-exterieure.webp"
                     alt="Caméra extérieure fixée sur un mur"
-                    width="1100"
-                    height="733"
+                    width="600"
+                    height="400"
                     loading="lazy"
                     decoding="async"
                   />
@@ -339,8 +351,8 @@
                   <img
                     src="assets/cloture-perimetre.webp"
                     alt="Clôture électrique sur un mur de périmètre"
-                    width="900"
-                    height="600"
+                    width="600"
+                    height="400"
                     loading="lazy"
                     decoding="async"
                   />
